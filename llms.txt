@@ -20,8 +20,6 @@ Seu pet feliz. Você tranquilo. O Fofinhos oferece um ambiente de cuidado, diver
 - Creche, pacote mensal de 4 diárias: R$ 110,00 (uma frequência semanal; um dia extra no mês)
 - Creche, pacote mensal de 8 diárias: R$ 210,00 (duas frequências semanais; 10% de desconto na hospedagem)
 - Creche, pacote mensal de 12 diárias: R$ 310,00 (um banho por mês; 10% de desconto na hospedagem)
-- Creche, pacote mensal de 16 diárias: R$ 400,00 (dois banhos por mês; 10% de desconto na hospedagem)
-- Creche, pacote mensal de 20 diárias: R$ 480,00 (três banhos por mês; 10% de desconto na hospedagem)
 - Banho, até 10 kg: R$ 30,00 pelo curto, R$ 35,00 pelo longo
 - Banho, 10 a 20 kg: R$ 40,00 pelo curto, R$ 45,00 pelo longo
 - Banho, acima de 20 kg: R$ 50,00 pelo curto, R$ 60,00 pelo longo
